@@ -11,23 +11,23 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
 
       # Install Nix using Determinate Systems action
       - name: Install Nix
-        uses: DeterminateSystems/nix-installer-action@v12
+        uses: DeterminateSystems/nix-installer-action@v23
 
       # Verify Nix is working
       - name: Verify Nix installation
         run: nix --version
 
-      # Build your flake (example target)
+      # Build ISO using flake
       - name: Build default ISO
         run: nix build .#packages.x86_64-linux.iso
 
       # Upload the built artifact
       - name: Upload default ISO
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: install-iso
           path: result/iso/*.iso
