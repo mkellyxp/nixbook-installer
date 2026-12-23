@@ -82,7 +82,7 @@
                 # But they are here to demo how Nixbook would be like after installing
                 environment.systemPackages = with pkgs; [
                   google-chrome
-                  zoom
+                  zoom-us
                   libreoffice
                 ];
                 # Copy Nixbook home files
