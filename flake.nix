@@ -2,7 +2,7 @@
   description = "Nixbook Live Session + Installer ISO with Cinnamon and Calamares";
 
   inputs = {
-    nixpkgs.url = "github:mkellyxp/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:mkellyxp/nixpkgs/nixos-26.11";
     nixpkgsTesting.url = "github:mkellyxp/nixpkgs/testing";
     flake-utils.url = "github:numtide/flake-utils";
   };
@@ -82,7 +82,7 @@
                 # But they are here to demo how Nixbook would be like after installing
                 environment.systemPackages = with pkgs; [
                   google-chrome
-                  zoom
+                  zoom-us
                   libreoffice
                 ];
                 # Copy Nixbook home files
